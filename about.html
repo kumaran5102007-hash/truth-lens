@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Project — Truth Lens</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #080807;
+            color: #e5e5e5;
+            font-family: Arial, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 28px 20px 45px;
+            min-height: 100vh;
+        }
+
+        /* Top Navigation Bar */
+        .nav-bar {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 28px;
+        }
+
+        .nav-link {
+            text-decoration: none;
+            padding: 8px 20px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            border: 1px solid #3a3219;
+            color: #cccccc;
+            background-color: #11110e;
+            transition: all 0.2s;
+        }
+
+        .nav-link:hover {
+            border-color: #d8b24c;
+            color: #ffffff;
+        }
+
+        .nav-link.active {
+            background-color: #d8b24c;
+            border-color: #d8b24c;
+            color: #080807;
+        }
+
+        /* Header Logo */
+        .logo-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-bottom: 22px;
+        }
+
+        .eagle-logo {
+            width: 140px;
+            height: auto;
+            border: 2px solid #d8b24c;
+            border-radius: 12px;
+            box-shadow: 0 0 12px rgba(216, 178, 76, 0.25);
+            margin-bottom: 10px;
+        }
+
+        .brand-name {
+            font-size: 13px;
+            letter-spacing: 5px;
+            color: #d8b24c;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+        /* About Container */
+        .about-wrapper {
+            width: 100%;
+            max-width: 720px;
+        }
+
+        .section-divider {
+            text-align: center;
+            font-size: 13px;
+            letter-spacing: 2.5px;
+            color: #d8b24c;
+            font-weight: bold;
+            margin-bottom: 18px;
+        }
+
+        .section-divider::after {
+            content: '';
+            display: block;
+            width: 55px;
+            height: 2px;
+            background-color: #d8b24c;
+            margin: 8px auto 0 auto;
+        }
+
+        .about-card {
+            background-color: #11110e;
+            border: 1px solid #2b2513;
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+            margin-bottom: 20px;
+        }
+
+        .about-card h1 {
+            font-family: Georgia, serif;
+            font-style: italic;
+            color: #d8b24c;
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .about-card h2 {
+            color: #d8b24c;
+            font-size: 17px;
+            margin-bottom: 14px;
+        }
+
+        .about-desc {
+            font-size: 14px;
+            line-height: 1.7;
+            color: #cccccc;
+            margin-bottom: 22px;
+        }
+
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+            gap: 14px;
+        }
+
+        .grid-box {
+            background-color: #080807;
+            border: 1px solid #2b2513;
+            border-radius: 12px;
+            padding: 18px;
+        }
+
+        .grid-box h3 {
+            color: #d8b24c;
+            font-size: 15px;
+            margin-bottom: 8px;
+        }
+
+        .grid-box p {
+            font-size: 13px;
+            line-height: 1.6;
+            color: #bbbbbb;
+        }
+
+        /* Workflow Steps */
+        .steps-list {
+            display: grid;
+            gap: 12px;
+        }
+
+        .step-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 14px;
+            background-color: #080807;
+            border: 1px solid #231e10;
+            border-radius: 10px;
+            padding: 14px 16px;
+        }
+
+        .step-num {
+            background-color: #d8b24c;
+            color: #080807;
+            font-weight: bold;
+            font-size: 13px;
+            min-width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .step-text strong {
+            color: #ffffff;
+            font-size: 14px;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .step-text span {
+            color: #aaaaaa;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        /* Back Button */
+        .back-btn {
+            display: inline-block;
+            text-decoration: none;
+            background-color: #d8b24c;
+            color: #080807;
+            font-weight: bold;
+            font-size: 14px;
+            padding: 12px 24px;
+            border-radius: 10px;
+            margin-top: 6px;
+            margin-bottom: 28px;
+            transition: background-color 0.2s;
+        }
+
+        .back-btn:hover {
+            background-color: #c59b27;
+        }
+
+        .footer-text {
+            font-size: 11px;
+            letter-spacing: 3px;
+            color: #666666;
+            text-transform: uppercase;
+            text-align: center;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link active">About Project</a>
+    </nav>
+
+    <!-- Eagle Logo -->
+    <div class="logo-container">
+        <img src="eagle.png" alt="Eagle Logo" class="eagle-logo">
+        <div class="brand-name">Truth Lens</div>
+    </div>
+
+    <div class="about-wrapper">
+        <div class="section-divider">ABOUT PROJECT</div>
+
+        <!-- Overview + Frontend / Backend / Use -->
+        <div class="about-card">
+            <h1>About Truth Lens</h1>
+            <p class="about-desc">
+                <strong>Truth Lens</strong> is an AI-powered Fact-Check Desk designed to verify online news,
+                identify misinformation and clickbait, and condense long articles into quick, readable summaries.
+            </p>
+
+            <div class="grid-container">
+                <div class="grid-box">
+                    <h3>🖥️ Frontend</h3>
+                    <p>Built with <strong>HTML, CSS, and JavaScript</strong> to provide a fast, responsive, dark-gold interface where users can paste news links or article text and view verdicts instantly.</p>
+                </div>
+
+                <div class="grid-box">
+                    <h3>🧠 Backend & AI</h3>
+                    <p>Powered by <strong>Python (Flask)</strong> and a <strong>BERT Transformer</strong> deep learning pipeline using WordPiece tokenisation to analyze language context and classify news.</p>
+                </div>
+
+                <div class="grid-box">
+                    <h3>🛡️ Purpose & Use</h3>
+                    <p>Helps stop the spread of fake news and clickbait by delivering a clear verdict with reasons, plus a crisp 5-to-10-line summary so users save time.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- How It Works -->
+        <div class="about-card">
+            <h2>How It Works</h2>
+            <div class="steps-list">
+                <div class="step-item">
+                    <div class="step-num">1</div>
+                    <div class="step-text">
+                        <strong>News Input</strong>
+                        <span>User pastes a news article link or full article text on the Home page.</span>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">2</div>
+                    <div class="step-text">
+                        <strong>Pre-processing & WordPiece Tokenisation</strong>
+                        <span>The backend cleans the text and breaks it into tokens understood by the BERT model.</span>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">3</div>
+                    <div class="step-text">
+                        <strong>BERT Classification</strong>
+                        <span>The Transformer model evaluates context and linguistic patterns to score authenticity.</span>
+                    </div>
+                </div>
+                <div class="step-item">
+                    <div class="step-num">4</div>
+                    <div class="step-text">
+                        <strong>Verdict & Summary</strong>
+                        <span>Returns a clear verdict, reasoning, and a short 5-to-10-line summary to the screen.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="index.html" class="back-btn">← Back to Fact-Check Desk</a>
+        </div>
+    </div>
+
+    <footer class="footer-text">TRUTHLENS · AI FACT-CHECK DESK</footer>
+
+</body>
+</html>
